@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://andyisbomb.com/sitemap.xml
+Sitemap: https://www.andyisbomb.com/sitemap.xml
